@@ -33,4 +33,4 @@ Jogo estilo Super Trunfo em linha de comando. O jogador enfrenta uma CPU; cada r
 - Mais atributos e maior coleção de cartas
 
 ## Autor
-Seu Nome — suas informações
+André Luis Salvador
